@@ -14,7 +14,7 @@ Founding collection: **ETERNAL GOLD** — five one-of-one works
 
 <br>
 
-[**Website**](https://achorunescape.github.io) &nbsp;·&nbsp; [**Collection**](https://achorunescape.github.io/#collection) &nbsp;·&nbsp; [**Process**](https://achorunescape.github.io/#process) &nbsp;·&nbsp; OpenSea *at mint*
+[**Website**](https://goldnftstudio.github.io) &nbsp;·&nbsp; [**Collection**](https://goldnftstudio.github.io/#collection) &nbsp;·&nbsp; [**Process**](https://goldnftstudio.github.io/#process) &nbsp;·&nbsp; OpenSea *at mint*
 
 </div>
 
@@ -31,31 +31,31 @@ eight-second loop, rendered in Blender and planned for release on Base.
 <table>
   <tr>
     <td align="center" width="20%">
-      <a href="https://achorunescape.github.io/art/01-the-forgotten-king.html">
+      <a href="https://goldnftstudio.github.io/art/01-the-forgotten-king.html">
         <img src="assets/work-01.jpg" width="190" alt="THE FORGOTTEN KING — black glass crown with golden points"><br>
         <sub><strong>01</strong> · THE FORGOTTEN KING</sub>
       </a>
     </td>
     <td align="center" width="20%">
-      <a href="https://achorunescape.github.io/art/02-the-last-soul.html">
+      <a href="https://goldnftstudio.github.io/art/02-the-last-soul.html">
         <img src="assets/work-02.jpg" width="190" alt="THE LAST SOUL — golden orb inside a ring of light"><br>
         <sub><strong>02</strong> · THE LAST SOUL</sub>
       </a>
     </td>
     <td align="center" width="20%">
-      <a href="https://achorunescape.github.io/art/03-beyond-eternity.html">
+      <a href="https://goldnftstudio.github.io/art/03-beyond-eternity.html">
         <img src="assets/work-03.jpg" width="190" alt="BEYOND ETERNITY — endless corridor of golden rings"><br>
         <sub><strong>03</strong> · BEYOND ETERNITY</sub>
       </a>
     </td>
     <td align="center" width="20%">
-      <a href="https://achorunescape.github.io/art/04-god-of-nothing.html">
+      <a href="https://goldnftstudio.github.io/art/04-god-of-nothing.html">
         <img src="assets/work-04.jpg" width="190" alt="GOD OF NOTHING — monolith split by a molten vein"><br>
         <sub><strong>04</strong> · GOD OF NOTHING</sub>
       </a>
     </td>
     <td align="center" width="20%">
-      <a href="https://achorunescape.github.io/art/05-the-origin-of-everything.html">
+      <a href="https://goldnftstudio.github.io/art/05-the-origin-of-everything.html">
         <img src="assets/work-05.jpg" width="190" alt="THE ORIGIN OF EVERYTHING — gold singularity with filaments of light"><br>
         <sub><strong>05</strong> · THE ORIGIN OF EVERYTHING</sub>
       </a>
@@ -95,5 +95,5 @@ profile. OpenSea links will be published when the collection is live.
 
 <div align="center">
   <sub>© 2026 GOLD NFT STUDIO · All rights reserved</sub><br>
-  <sub>Rendered in Blender · No generative AI · <a href="https://achorunescape.github.io/sitemap.xml">Sitemap</a></sub>
+  <sub>Rendered in Blender · No generative AI · <a href="https://goldnftstudio.github.io/sitemap.xml">Sitemap</a></sub>
 </div>
