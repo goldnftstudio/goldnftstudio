@@ -9,7 +9,7 @@
 
 **A R T &nbsp;&nbsp; B E Y O N D &nbsp;&nbsp; R E A L I T Y**
 
-Independent digital art studio · Procedural 3D · Blender<br>
+Independent digital art studio · 1/1 artworks · Base<br>
 Founding collection: **ETERNAL GOLD** — five one-of-one works
 
 <br>
@@ -26,7 +26,7 @@ Founding collection: **ETERNAL GOLD** — five one-of-one works
 
 Black glass, molten gold and cosmic dust — five digital sculptures about memory,
 permanence and light. Each work exists exactly once, as a 4K still and an
-eight-second loop, rendered in Blender and planned for release on Base.
+eight-second loop, planned for release on Base.
 
 <table>
   <tr>
