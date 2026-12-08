@@ -65,28 +65,27 @@ eight-second loop, rendered in Blender and planned for release on Base.
 
 ## The studio
 
-**GOLD NFT STUDIO** is an independent digital art practice founded in 2026. We
-work procedurally — building scenes from geometry, light and material rather
-than prompting them into existence — and we are interested in the point where
-an object stops being an image and starts carrying a story.
+**GOLD NFT STUDIO** is an independent digital art studio exploring the
+intersection of darkness, beauty and eternity. Exclusive 1/1 artworks beyond the
+boundaries of reality.
 
 ETERNAL GOLD is our founding collection. It is deliberately small: five works,
-each one of one, each released once. There are no editions, no generative
-shortcuts, and no claims beyond what the files can prove.
+each one of one, each released once. There are no editions, no second versions,
+and no claims beyond what the work itself carries.
 
-## Rendered, not generated
+## The making
 
 | | |
 |---|---|
-| **Geometry** | Crowns, orbs, corridors and monoliths are modelled procedurally — rings, prisms and curves repeated until a form emerges. |
-| **Light** | Molten gold is a material, not a colour. Cycles ray-traces every reflection at 48 samples with denoising and AgX tone mapping. |
+| **Geometry** | Crowns, orbs, corridors and monoliths are modelled as forms — rings, prisms and curves repeated until an object emerges. |
+| **Light** | Molten gold is a material, not a colour; every reflection is traced. |
 | **Permanence** | One render per work at 3840 × 4800, plus an eight-second loop. Fixed edition of one: no re-renders, no variants. |
 
 ## Collection facts
 
 | Works | Edition | Resolution | Medium | Chain | Release |
 |:---:|:---:|:---:|---|---|---|
-| 5 | 1/1 each | 3840 × 4800 | Procedural 3D · Blender Cycles | Base (planned) | Unreleased |
+| 5 | 1/1 each | 3840 × 4800 | Digital sculpture | Base (planned) | Unreleased |
 
 No work is currently for sale. No sales, offers or awards are claimed on this
 profile. OpenSea links will be published when the collection is live.
@@ -95,5 +94,5 @@ profile. OpenSea links will be published when the collection is live.
 
 <div align="center">
   <sub>© 2026 GOLD NFT STUDIO · All rights reserved</sub><br>
-  <sub>Rendered in Blender · No generative AI · <a href="https://goldnftstudio.github.io/sitemap.xml">Sitemap</a></sub>
+  <sub>Independent digital art studio · <a href="https://goldnftstudio.github.io/sitemap.xml">Sitemap</a></sub>
 </div>
